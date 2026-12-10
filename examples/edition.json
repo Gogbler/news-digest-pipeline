@@ -1,0 +1,108 @@
+{
+  "edition_id": "ed-20261210-143422-43d4e9",
+  "generated_at": "2026-12-10T14:34:22.307864Z",
+  "stats": {
+    "items_fetched": 6,
+    "clusters_created": 5,
+    "duplicates_merged": 1,
+    "items_filtered_out": 1,
+    "items_published": 4,
+    "items_needing_review": 0,
+    "llm_tokens_used": 600,
+    "llm_cost_estimate_usd": 0.00018
+  },
+  "fundraising": [
+    {
+      "cluster_id": "be61ec6cc68b",
+      "section": "fundraising",
+      "title": "AcmeAI raises $15M Series A led by Sequoia",
+      "published_at": "2026-12-10T14:34:22.245264Z",
+      "source_urls": [
+        "https://techstartups.example.com/acmeai-series-a",
+        "https://news.example.com/acmeai-15m-funding"
+      ],
+      "source_names": [
+        "TechStartups",
+        "NewsSite"
+      ],
+      "needs_review": false,
+      "grounding_notes": [],
+      "score": 2.05,
+      "data": {
+        "company": "AcmeAI",
+        "round": "Series A",
+        "amount": "$15M",
+        "investors": [],
+        "summary": "AcmeAI raises $15M Series A led by Sequoia"
+      }
+    }
+  ],
+  "talent_moves": [],
+  "startups_hiring": [
+    {
+      "cluster_id": "0274871bb3f4",
+      "section": "startups_hiring",
+      "title": "VectorLabs is hiring founding engineers",
+      "published_at": "2026-12-10T14:34:22.245264Z",
+      "source_urls": [
+        "https://news.example.com/vectorlabs-hiring"
+      ],
+      "source_names": [
+        "NewsSite"
+      ],
+      "needs_review": false,
+      "grounding_notes": [],
+      "score": 1.85,
+      "data": {
+        "company": "VectorLabs",
+        "stage": "Undisclosed",
+        "notable_roles": [
+          "Software Engineer"
+        ],
+        "apply_or_source_url": "https://news.example.com/vectorlabs-hiring"
+      }
+    }
+  ],
+  "company_spotlight": [
+    {
+      "cluster_id": "04dcecce8118",
+      "section": "company_spotlight",
+      "title": "OrbitDB launches serverless vector engine",
+      "published_at": "2026-12-10T14:34:22.245264Z",
+      "source_urls": [
+        "https://news.example.com/orbitdb-launch"
+      ],
+      "source_names": [
+        "NewsSite"
+      ],
+      "needs_review": false,
+      "grounding_notes": [],
+      "score": 1.82,
+      "data": {
+        "company": "OrbitDB",
+        "what_they_do": "OrbitDB launches serverless vector engine",
+        "why_it_matters": "Notable activity in the tech and startup ecosystem."
+      }
+    },
+    {
+      "cluster_id": "743bafcfa867",
+      "section": "company_spotlight",
+      "title": "Jane Doe joins NovaCloud as CTO",
+      "published_at": "2026-12-10T09:00:00Z",
+      "source_urls": [
+        "https://techstartups.example.com/jane-doe-novacloud"
+      ],
+      "source_names": [
+        "TechStartups"
+      ],
+      "needs_review": false,
+      "grounding_notes": [],
+      "score": 1.7868,
+      "data": {
+        "company": "Jane",
+        "what_they_do": "Jane Doe joins NovaCloud as CTO",
+        "why_it_matters": "Notable activity in the tech and startup ecosystem."
+      }
+    }
+  ]
+}

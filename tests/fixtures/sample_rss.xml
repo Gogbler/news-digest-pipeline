@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>TechStartups Feed</title>
+    <link>https://techstartups.example.com</link>
+    <description>Startup &amp; VC news</description>
+    <item>
+      <title>AcmeAI raises $15M Series A led by Sequoia</title>
+      <link>https://techstartups.example.com/acmeai-series-a?utm_source=rss&amp;utm_medium=feed</link>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <description>&lt;p&gt;AcmeAI raised $15M in a Series A round led by Sequoia Capital to expand its developer platform.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jane Doe joins NovaCloud as CTO</title>
+      <link>https://techstartups.example.com/jane-doe-novacloud?ref=newsletter</link>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Former Stripe engineering leader Jane Doe joins NovaCloud as Chief Technology Officer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Top 10 holiday pasta recipe ideas</title>
+      <link>https://techstartups.example.com/pasta-recipe</link>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+      <description>&lt;p&gt;A delicious pasta recipe for your weekend dinner.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
