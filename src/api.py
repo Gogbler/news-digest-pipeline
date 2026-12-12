@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import RedirectResponse
 
 from src.config import settings
 from src.models import DigestEdition
@@ -20,6 +21,11 @@ app = FastAPI(
 
 def get_store() -> SQLiteEditionStore:
     return SQLiteEditionStore(settings.database_path)
+
+
+@app.get("/", include_in_schema=False)
+def root() -> RedirectResponse:
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health")
